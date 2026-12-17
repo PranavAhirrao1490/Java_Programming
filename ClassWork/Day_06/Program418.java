@@ -1,0 +1,32 @@
+import java.util.*;
+
+class Student
+{
+
+    public int Rno;
+    public String Name;
+    public float Marks;
+    public  String City;
+
+    @Override  
+    public String toString()
+    {
+        return  Rno+" | "+Name+" | "+Marks+" | "+City;
+    }
+}
+class Program418
+{
+    public static void main(String A[] )
+    {
+        Student sobj = new Student();
+
+        sobj.Rno=11;
+        sobj.Name="Amit";
+        sobj.Marks=89.78f;
+        sobj.City="pune";
+
+        System.out.println(sobj);
+        System.out.println(sobj);
+        System.out.println(sobj);
+    }
+}
